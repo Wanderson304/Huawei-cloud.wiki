@@ -1,5 +1,7 @@
 **Treinamentos**
 
+[Site de treinamento e Certificação HUAWEI CLOUD](https://www.huaweicloud.com/intl/pt-br/partners/training/) <br>
+
 **Básico**
 
 [Conhecendo a HUAWEI CLOUD](https://intl-education-en.huaweicloud.com/courses/course-v1:HuaweiX+CBUENXX002+Self-paced/about) <br>
